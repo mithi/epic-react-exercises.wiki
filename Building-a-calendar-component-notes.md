@@ -4,6 +4,7 @@
 - Add storybook to existing projects
 
 # Tables the right way
+- https://css-tricks.com/complete-guide-table-element/
 - https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics
 - https://www.w3.org/TR/html401/struct/tables.html
 - https://www.tutorialspoint.com/html/html_tables.htm
