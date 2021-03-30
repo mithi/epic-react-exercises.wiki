@@ -1,4 +1,4 @@
-> Bare Minimum painlessly stylable (fairly accessible) calendar component
+> Bare Minimum, painlessly stylable, (and fairly accessible) calendar component
 # Publishing
 - https://blog.logrocket.com/the-complete-guide-to-publishing-a-react-package-to-npm/
 - Add storybook to existing projects
