@@ -14,11 +14,13 @@ Some argue that a calendar should be an ordered lists while others argue it shou
 <img width="322" alt="Screen Shot 2021-03-30 at 2 50 02 PM" src="https://user-images.githubusercontent.com/1670421/112948734-ffda7580-916a-11eb-8293-4c296d74ccf3.png">
 
 By passing classnames you can use:
-- styled components (https://github.com/styled-components/styled-components/issues/2113)
-- emotion
+- plain old css
 - css modules
 - tailwind
-- plain old css
+- stitches (https://stitches.dev/docs/api#css)
+- emotion (https://emotion.sh/docs/class-names)
+- styled components (https://github.com/styled-components/styled-components/issues/2113)
+
 
 # Publishing
 - https://blog.logrocket.com/the-complete-guide-to-publishing-a-react-package-to-npm/
