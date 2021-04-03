@@ -125,5 +125,116 @@
   - no adaptive streaming with different video resolution, buffering or live events
 
 # Forms
+- `form` encapsulates all controls
+
+## `input` element
+- button 
+- checkbox
+- radio 
+- submit
+- image as the submit button 
+- reset
+
+## `input` element types
+- password
+- email
+- url
+- tel
+- search
+- number
+- `file`
+
+## date and time controls (relatively new) 
+- date
+- datetime
+- date-time-local
+- month
+- time
+- week 
+- color picker
+- range (range slider`
+
+## Others 
+- select
+- textarea
+- fieldset - group related controls
+- legend - caption to fieldset
+- label - descriptive text for input controls for accessibility 
+- button - same as `input` but you  can create content that is not just simple text
+
+```html
+<form action="#" method="post">
+  <fieldset>
+    <legend>Personal Data</legend>
+    <p> Your personal data here >
+    <label for="fname">First name:</label>
+    <input id="fname" type="text" name="fname" />
+    <label for="pwd">Password:</label>
+    <input id="pwd" type="password" name="pwd" />
+    <label for="gender">Gender</label>
+    <select id="gender" name="gender">
+      <option label="male" value="male" selected />
+      <option label="female" value="female" />
+      <option label="none of the above" value="none of the above" />
+      <option label="prefer not to say" value="prefer not to day" />
+    </select>      
+  </fieldset>
+  <fieldset>
+    <legend>More information</legend>
+    <p>What is your membership status</p>
+    <label><input type="radio" name="membership" value="none"/>Not a member</label>
+    <label><input type="radio" name="membership" value="silver"/>silver member</label>
+    <label><input type="radio" name="membership" value="gold"/>gold member</label>
+    <br/>
+    <p>What is your privacy settings</p>
+    <label><input type="checkbox" name="privacy-settings"/>is private</label>
+  </fieldset>
+  <input type="submit" value="register" />
+  <!-- same as <button type="submit>register</button>  -->
+</form>
+```
+Data list, you can bind it to the salutation textbox
+```html
+    <datalist id="genderlist">
+      <option value="male" selected />
+      <option value="female" />
+      <option  value="none of the above" />
+      <option value="prefer not to day" />
+    </datalist>  
+    <input id="gender" type="text" list="genderlist" name="gender" autofocus />
+```
+
+hidden fields
+- when you send the form this will also be sent but the user will not see this
+
+optgroup
+```html
+
+<select id="car">
+  <optgroup label="japanese cars">
+    <option value="honda">Honda</option>
+    <option value="toyota">Toyota</option>
+  </optgroup>
+  <optgroup label="german cars">
+    <option value="audi">Audi</option>
+    <option value="vw">Volkswagen</option>
+  </optgroup>
+</select>
+
+```
+Sliders
+```html
+<form> 
+  <label>
+    Number of machines
+    <input id="numberOfMatchines" type="range" min="1" max="8" value="2" step="" type="number" pattern="[A-Za-z]{3}-\d{3}"/>
+  </label>
+  <input type="reset" value="reset" />
+  <input type="submit" value="increment" />
+</form>
+```
+
+- placeholders
+- `title="Please specify the last name"`, `required`
 
 # Others
