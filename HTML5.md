@@ -1,0 +1,129 @@
+# `div` replacements
+- `article` - independent, self contained like blog entry, author biography etc
+- `aside` - content separate from surrounding content aside from the content it is placed in 
+- `figure` - self contained content like illustration, diagram, photo, usually wraps `img` with `figcaption`
+- `figcaption`
+- `footer` - can be document or section, contain information about container element, can contain important links, copyright notice, terms of use, contact info
+- `header` - enhanced heading for document or section, can contain logo, byline, set of navigation link
+- `hgroup` - example title with subtitles
+- `nav` - a block of links on a page, page may have multiple `nav` 
+- `section` use it only if other semantic elements do not apply, rule of thumb is that it should begin with a heading (`h1`, `h2`)
+
+# Enriching Texts 
+- `em` - emphasis, italic
+- `strong` - bold, important
+- `span`
+- `abbr` - `The <abbr title= "World Health Organization">WHO</abbr> was founded in 1948.`
+- `bro` - override current text direction (`ltr`, left to right or `rtl` right to left
+- `big` - larger font than its environment
+- `code` - `<code> print("hello world") </code>`
+- `del` - text that has been deleted, `ins` - inserted to a document
+- `dfn` defines a definition term. `<dfn>HTML</defn> is the standard markup for creating webpages
+- `time` - time related value. example: `<p> my birthday is on <time>1969-09-07</time>
+- `kbd` - keyboard input
+- `mark` - marked text, use to highlight part of text
+- `pre` preserves spaces and line breaks, fixed-width font
+- `q` - short quotation
+- `samp` sample output of a computer program
+- `small` smaller text uses a smaller font than its environment
+- `sub` subscripted text, `sup` superscripted text
+- `var` variable of a code
+- `br` - line break
+- `wbr` - specifies a position where it would be okay to add a line break, this feature is great when you have a long text that could be broken during rendering
+```
+<p>ThisIsAVeryLong<wbr/>TextWrittenAss<wbr/>OneWorld</p>
+```
+- lists: `ul`, `ol`, `li`
+- `<a href>I am a link</a>`
+- `img`
+
+# tables
+- `table`, `thead`, `tbody`, `tfoot`, `th`, `td`, `tr`
+- `colspan=2`, `rowspan=3`
+```html
+
+<tr>
+  <th headers="anotherHeader" scope="col">False</th>
+</tr>
+```
+- `anotherHeader` is semantically connected to the `Fals`
+- `col` the corresponding `th` tag are headers for a column
+- table captions
+```html
+<table>
+  <caption>
+    Monthly Sales
+    <br/>
+    (March, 2013)
+  </caption>
+</table>
+```
+
+## `iframe`
+```html
+<iframe 
+  width="640"
+  src="https://www.youtube.com/embed/asdladj91qdns"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+```
+
+# Multimedia
+```html
+<video width="450" height="360" controls autoplay>
+  <source src="a_great_movie_video.mp4" type="video/mp4"
+</video>
+
+<audio controls>
+  <source src="elearning_is_great.mp3" type="audio/mpeg">
+</audio>
+```
+- `controls` defines audio controls like volume, pause, play
+- `source` define various audio files and formats which the browsers may choose from  
+```html
+<video src="./Video/Carribean.mp4" constrols autoplay><video />
+```
+- Other attributes: `width`, `height`
+- `poster` - allows specifying the image to be shown while the video is downloading or until the user hits the playbutton
+- `mute` you can tell the player that your video should be muted
+- `loop` start over again every time it's finished
+- video formats `video/mp4`, `video/ogg`, `video/webm`
+```html
+
+<video controls poster="Images/VideoPoster">
+  <source src="Video/caribberan.webm" type="video/webm" />
+</video>
+
+<video controls 
+  poster="Images/VideoPoster.png">
+  <source src="Video/Caribean.webm" type="video/webm" />
+  <source src="Video/Caribean.mp4 type="video/mp4" />
+  Sorry, HTML5 video is not supported
+</video>
+
+<audio controls>
+  <source="audio.mp3" type="audio/mpec" />
+</audio> 
+// mp3
+// wav
+// ogg vorbis
+
+<video>
+  <!-- source tags omitted -->
+  <track src="subtitlesEn.vtt" kind="subtitles" srclang="en" label="english" />
+  <track src="subtitlesHu.vtt" kind="subtitles" srclang="hu" label="hungarian" />
+</video> 
+```
+- `track` is a text stream
+- `kind` is `caption`, `chapters`, `description`, `metadata`, `subtitles`
+- `srclang` is required when `kind=subtitles`
+- What it cannot do
+  - cannot support audio or video capturing or recording
+  - no copyright protection system
+  - no adaptive streaming with different video resolution, buffering or live events
+
+# Forms
+
+# Others
