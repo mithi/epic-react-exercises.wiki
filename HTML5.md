@@ -237,4 +237,57 @@ Sliders
 - placeholders
 - `title="Please specify the last name"`, `required`
 
-# Others
+# definition list
+
+definition lists
+- `dl` list of definitions 
+- `dt` definition terms
+- `dd` definition descriptions (indented)
+```
+<dl>
+  <dt> System.Byte </dt>
+  <dd> 8-bit unsigned integer </dd>
+</dl>
+```
+
+## `hr`, `q`, `blockquote`
+thematic breaks - `hr`
+quotes - 
+```html
+<q cite="https://magazin.com/article">Thousand ways of extension</q>
+<blockquote cite="">
+Longer paragraph
+</a>
+```
+
+## images and mapping
+- example color picker defined as a single image
+```html
+<img src="myimage.png" usemap="#mymap" />
+<map name="mymap">
+  <area shape="rect" coords="10,10,54,86" title="iam a rectable" href="#what" alt="what"/>
+  <area shape="circle" coords="102,34,28" />
+  <area shape="poly" coords="84,16,21,38,114,38" /> <!--- coordinate of all corners -->
+</map>
+```
+- `alt`, `href`, `hreflang`, `media`, `rel`, `target`, `type`
+
+
+## Visualizing progress
+used to represent the progress of a task,
+only has two attributes, max and value
+```html
+<progress max="25" value="3" id="progress" />
+```
+
+## inline frames
+- security considerations
+- you can add html `displaytitle.html` three times in one page for example
+
+## Custom attributes
+- you can add your own attributes on any html element `data-product-cpu`, you can get it via javascript example `htmlNode.getAttribute('data-product-cpu')`
+
+## Canvas
+- an element which is a place you can draw
+- leverages hardware acceleration
+- you can create overlapping layers on your page, fractional pixels 
