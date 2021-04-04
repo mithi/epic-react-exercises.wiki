@@ -9,7 +9,6 @@
 - 
 
 # CSS
-  - Webdev simplified: https://courses.webdevsimplified.com/learn-react-today
   - JWC: CSS for JS Devs course
   - Games: 
     - Flexbox Froggy
