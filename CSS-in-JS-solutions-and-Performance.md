@@ -225,7 +225,7 @@ Cons:
 - emotion/styled takes a different approach towards dynamic props which can be slightly less flexible.
 - Ultimately, Emotion is so similar to styled-components that it largely doesn't matter which you pick. They're both fantastic choices.
 
-# Tailwind
+## Tailwind
 - Tailwind is a utility-first CSS framework.
 - "Utilities" in this context are short CSS classes that map to specific styles. Here's an example:
 
