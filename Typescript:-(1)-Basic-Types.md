@@ -262,3 +262,85 @@ alert("card: " + pickedCard1.card + " of " + pickedCard1.suit);
 let pickedCard2 = pickCard(15);
 alert("card: " + pickedCard2.card + " of " + pickedCard2.suit);
 ```
+
+Implement swap which receives 2 persons and returns them in the reverse order
+
+```ts
+export type Person = User | Admin
+
+export function swap<T1, T2>(v1: T1, v2: T2): [T2, T1] {
+    return [v2, v1];
+}
+
+function test1() {
+    console.log('test1:');
+    const [secondUser, firstAdmin] = swap(admins[0], users[1]);
+    logUser(secondUser);
+    logAdmin(firstAdmin);
+}
+
+function test2() {
+    console.log('test2:');
+    const [secondAdmin, firstUser] = swap(users[0], admins[1]);
+    logAdmin(secondAdmin);
+    logUser(firstUser);
+}
+
+function test3() {
+    console.log('test3:');
+    const [secondUser, firstUser] = swap(users[0], users[1]);
+    logUser(secondUser);
+    logUser(firstUser);
+}
+```
+    Define type PowerUser which should have all fields
+    from both User and Admin (except for type),
+    and also have type 'powerUser' without duplicating
+    all the fields in the code.
+
+```ts
+type PowerUser = Omit<User, 'type'> & Omit<Admin, 'type'> & { type: 'powerUser' }
+```
+
+    The server API format was decided to be the following:
+
+    In case of success: { status: 'success', data: RESPONSE_DATA }
+    In case of error: { status: 'error', error: ERROR_MESSAGE }
+
+    The API engineer started creating types for this API and
+    quickly figured out that the amount of types needed to be
+    created is too big.
+
+```ts
+export type ApiResponse<T> = { status: 'success', data: T } | { status: 'error', error: string }
+
+export function requestAdmins(callback: (response: ApiResponse<Admin[]>) => void) {
+    callback({
+        status: 'success',
+        data: admins
+    });
+}
+
+
+
+export function requestUsers(callback: (response: ApiResponse<User[]>) => void) {
+    callback({
+        status: 'success',
+        data: users
+    });
+}
+
+export function requestCurrentServerTime(callback: (response: ApiResponse<number>) => void) {
+    callback({
+        status: 'success',
+        data: Date.now()
+    });
+}
+
+export function requestCoffeeMachineQueueLength(callback: (response: ApiResponse<number>) => void) {
+    callback({
+        status: 'error',
+        error: 'Numeric value has exceeded Number.MAX_SAFE_INTEGER.'
+    });
+}
+```
