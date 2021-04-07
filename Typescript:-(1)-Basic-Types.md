@@ -142,7 +142,8 @@ console.log(age) // returns "62"
 
 # Tricks
 
-```
+Filter by either `name`, `age`, or `occupation` but NOT by `type`
+```ts
 interface User {
     type: 'user';
     name: string;
