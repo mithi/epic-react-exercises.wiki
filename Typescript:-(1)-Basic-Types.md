@@ -1,4 +1,5 @@
 #### Typescript Links
+- [Typescript Exercises](https://typescript-exercises.github.io/)
 - [Advanced TypeScript Types Cheat Sheet (with Examples)](https://www.freecodecamp.org/news/advanced-typescript-types-cheat-sheet-with-examples/)
 - [Fettblog: Typescript Guide](https://fettblog.eu/guides/)
 
